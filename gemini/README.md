@@ -16,7 +16,9 @@ shipments that your Flexport account already has permission to see.
 
 If Flexport isn't available in your app, your Gemini Enterprise administrator can add the
 [Custom MCP connector](https://docs.cloud.google.com/gemini/enterprise/docs/connectors/custom-mcp-server/set-up-custom-mcp-server)
-using `https://mcp.flexport.com/mcp` over Streamable HTTP.
+using `https://mcp.flexport.com/mcp` over Streamable HTTP. This setup also requires a Flexport
+OAuth client ID and secret configured for Gemini Enterprise. If you need help with OAuth setup,
+contact your Flexport account team.
 
 ## Sample prompts
 
