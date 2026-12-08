@@ -2,4 +2,4 @@
 
 ## 0.1.0
 
-- Draft Gemini Enterprise plugin with one shipment-tracking skill.
+- Add a Gemini Enterprise plugin with a skill for checking shipment status and arrival dates.
