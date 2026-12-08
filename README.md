@@ -20,6 +20,8 @@ environment variable is required.
 Install **Flexport** from your AI client's plugin marketplace, such as the
 [Cursor Marketplace](https://cursor.com/marketplace).
 
+For Gemini Enterprise, see the [Gemini plugin package](gemini/) and its setup instructions.
+
 For clients without a Flexport plugin, add the server manually if the client supports remote
 (Streamable HTTP) MCP servers:
 
