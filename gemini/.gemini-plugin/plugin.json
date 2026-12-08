@@ -1,0 +1,17 @@
+{
+  "name": "flexport-logistics",
+  "displayName": "Flexport",
+  "version": "0.1.0",
+  "description": "Look up Flexport shipments and check their status and arrival dates in Gemini Enterprise.",
+  "author": {
+    "name": "Flexport",
+    "email": "hello@flexport.com",
+    "url": "https://www.flexport.com"
+  },
+  "homepage": "https://www.flexport.com/technology/flexport-mcp/",
+  "repository": "https://github.com/flexport/client-mcp-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["flexport", "logistics", "shipment-tracking"],
+  "skills": ["./skills/flexport-track-shipment/SKILL.md"],
+  "mcpServers": "./.mcp.json"
+}
